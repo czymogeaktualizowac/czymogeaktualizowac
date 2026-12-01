@@ -1,15 +1,15 @@
 {
-  "at" : "2026-12-01T06:39:28.043705877Z",
+  "at" : "2026-12-01T18:17:05.915567863Z",
   "changes" : [ {
-    "kind" : "plugin-release",
-    "subject" : "dhl-polska",
-    "version" : "2.0.8",
-    "detail" : "DHL eCommerce Poland 2.0.8"
+    "kind" : "wordpress-prerelease",
+    "subject" : "wordpress",
+    "version" : "7.2-RC4",
+    "detail" : "WordPress 7.2-RC4"
   }, {
-    "kind" : "plugin-release",
-    "subject" : "flexible-shipping",
-    "version" : "6.13.10",
-    "detail" : "Flexible Shipping 6.13.10"
+    "kind" : "woocommerce-prerelease",
+    "subject" : "woocommerce",
+    "version" : "11.4.0-beta.1",
+    "detail" : "WooCommerce 11.4.0-beta.1"
   } ],
   "errors" : [ ],
   "pluginsOk" : 17,
