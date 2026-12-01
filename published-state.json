@@ -1,11 +1,11 @@
 {
-  "at" : "2026-11-30T17:49:09.979714380Z",
+  "at" : "2026-12-01T06:47:34.157976880Z",
   "latestVersion" : {
     "apaczka-pl" : "1.4.4",
     "apaczka-pl-mapa-punktow" : "1.4.7",
-    "dhl-polska" : "2.0.7",
+    "dhl-polska" : "2.0.8",
     "flexible-invoices" : "7.1.3",
-    "flexible-shipping" : "6.13.9",
+    "flexible-shipping" : "6.13.10",
     "furgonetka" : "1.9.11",
     "globkurier" : "2.7.1",
     "imoje" : "4.16.1",
