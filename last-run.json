@@ -1,15 +1,15 @@
 {
-  "at" : "2026-11-30T17:24:19.176447240Z",
+  "at" : "2026-12-01T06:39:28.043705877Z",
   "changes" : [ {
     "kind" : "plugin-release",
-    "subject" : "woo-payu-payment-gateway",
-    "version" : "2.12.3",
-    "detail" : "PayU (Woo) 2.12.3"
+    "subject" : "dhl-polska",
+    "version" : "2.0.8",
+    "detail" : "DHL eCommerce Poland 2.0.8"
   }, {
     "kind" : "plugin-release",
-    "subject" : "platnosci-online-blue-media",
-    "version" : "5.1.2",
-    "detail" : "Autopay (Blue Media) 5.1.2"
+    "subject" : "flexible-shipping",
+    "version" : "6.13.10",
+    "detail" : "Flexible Shipping 6.13.10"
   } ],
   "errors" : [ ],
   "pluginsOk" : 17,
