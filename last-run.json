@@ -1,16 +1,6 @@
 {
-  "at" : "2026-12-01T18:17:05.915567863Z",
-  "changes" : [ {
-    "kind" : "wordpress-prerelease",
-    "subject" : "wordpress",
-    "version" : "7.2-RC4",
-    "detail" : "WordPress 7.2-RC4"
-  }, {
-    "kind" : "woocommerce-prerelease",
-    "subject" : "woocommerce",
-    "version" : "11.4.0-beta.1",
-    "detail" : "WooCommerce 11.4.0-beta.1"
-  } ],
+  "at" : "2026-12-02T06:28:27.076015816Z",
+  "changes" : [ ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
