@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-03T06:45:09.819378792Z",
+  "generatedAt" : "2026-12-03T18:18:27.364743808Z",
   "plugins" : {
     "apaczka-pl" : {
       "slug" : "apaczka-pl",
@@ -14,7 +14,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://www.apaczka.com/zostan-sprzedawca",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "1.4.4",
         "released" : "2026-08-25T14:42:42.836877Z",
@@ -386,7 +386,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "1.4.7",
         "released" : "2026-08-25T13:53:21.825378Z",
@@ -737,15 +737,49 @@
       "vendor" : "DHL",
       "category" : "shipping",
       "activeInstalls" : 400,
-      "latestVersion" : "2.0.8",
-      "lastUpdated" : "2026-12-01 2:13am GMT",
+      "latestVersion" : "2.1.0",
+      "lastUpdated" : "2026-12-03 2:41pm GMT",
       "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "7.4",
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://octol.io/dhl-polska",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
+        "version" : "2.1.0",
+        "released" : "2026-12-03T14:41:41.379819Z",
+        "firstSeen" : "2026-12-03T18:18:27.364743808Z",
+        "prerelease" : false,
+        "headers" : {
+          "pluginName" : "DHL Polska - Oficjalna integracja dla WooCommerce",
+          "version" : "2.1.0",
+          "license" : "GPLv2 or later",
+          "requiresPhp" : "7.4",
+          "requiresWp" : "6.4",
+          "wcRequires" : "11.0",
+          "wcTested" : "11.4",
+          "testedWp" : "7.2",
+          "stableTag" : "2.1.0",
+          "requiresPlugins" : [ ],
+          "changelogHead" : "= 2.1.0 - 2026-12-03 =\n* Dodano opcjonalny próg darmowej wysyłki w metodzie DHL z zachowaniem wyboru punktu odbioru.\n* Dodano przeliczanie progu darmowej wysyłki przez obsługiwane przełączniki walut, w tym WooPayments."
+        },
+        "checksum" : {
+          "status" : "OK",
+          "filesChecked" : 975,
+          "mismatched" : [ ],
+          "missing" : [ ],
+          "detail" : "all 975 listed files checked: code files match"
+        },
+        "zipSha256" : "500407c9d52f9333f741a195c28840d3d9924fed0570b2e610091842a05b6a15",
+        "zipBytes" : 1983951,
+        "forum" : {
+          "topics7d" : 0,
+          "mentioningVersion" : 0,
+          "level" : "NONE",
+          "windowComplete" : false,
+          "sample" : [ ]
+        }
+      }, {
         "version" : "2.0.8",
         "released" : "2026-12-01T02:13:22.911263Z",
         "firstSeen" : "2026-12-01T06:39:28.043705877Z",
@@ -1168,7 +1202,7 @@
       "supportThreads" : 2,
       "supportThreadsResolved" : 2,
       "homepage" : "https://wordpress.org/plugins/flexible-invoices/",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "7.1.3",
         "released" : "2026-11-16T11:12:33.822632Z",
@@ -1556,10 +1590,10 @@
       "lastUpdated" : "2026-12-01 2:01am GMT",
       "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "7.4",
-      "supportThreads" : 3,
+      "supportThreads" : 4,
       "supportThreadsResolved" : 2,
       "homepage" : "https://octol.io/fs-plugin-uri",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "6.13.10",
         "released" : "2026-12-01T02:01:27.647494Z",
@@ -1987,7 +2021,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://furgonetka.pl",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "1.9.11",
         "released" : "2026-11-26T11:01:22.621441Z",
@@ -2019,7 +2053,7 @@
           "topics7d" : 0,
           "mentioningVersion" : 0,
           "level" : "NONE",
-          "windowComplete" : false,
+          "windowComplete" : true,
           "sample" : [ ]
         }
       }, {
@@ -2419,7 +2453,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "2.7.1",
         "released" : "2026-10-28T10:23:18.848148Z",
@@ -2787,7 +2821,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://imoje.pl",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "4.16.1",
         "released" : "2026-09-08T10:02:02.165483Z",
@@ -3133,15 +3167,47 @@
       "vendor" : "InPost",
       "category" : "shipping",
       "activeInstalls" : 10000,
-      "latestVersion" : "2.0.1",
-      "lastUpdated" : "2026-11-25 8:32am GMT",
-      "apiTestedWp" : "7.1.5",
+      "latestVersion" : "2.0.2",
+      "lastUpdated" : "2026-12-03 11:02am GMT",
+      "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "8.2",
       "supportThreads" : 2,
       "supportThreadsResolved" : 0,
       "homepage" : "https://wordpress.org/plugins/inpost-for-woocommerce/",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
+        "version" : "2.0.2",
+        "released" : "2026-12-03T11:02:06.975883Z",
+        "firstSeen" : "2026-12-03T18:18:27.364743808Z",
+        "prerelease" : false,
+        "headers" : {
+          "pluginName" : "InPost PL",
+          "version" : "2.0.2",
+          "license" : "GPLv3",
+          "requiresPhp" : "8.2",
+          "requiresWp" : "5.3",
+          "testedWp" : "7.2",
+          "stableTag" : "2.0.2",
+          "requiresPlugins" : [ ],
+          "changelogHead" : "= 2.0.2 =\r\n* Fix CVE reported by Wordfence\r\n* Fix deprecated errors"
+        },
+        "checksum" : {
+          "status" : "OK",
+          "filesChecked" : 169,
+          "mismatched" : [ ],
+          "missing" : [ ],
+          "detail" : "all 169 listed files checked: code files match"
+        },
+        "zipSha256" : "4eaa64af34bc7df9a1370a893b5fec54a28dc53fd64a5c7aa632e1df1708c1e9",
+        "zipBytes" : 666945,
+        "forum" : {
+          "topics7d" : 0,
+          "mentioningVersion" : 0,
+          "level" : "NONE",
+          "windowComplete" : false,
+          "sample" : [ ]
+        }
+      }, {
         "version" : "2.0.1",
         "released" : "2026-11-25T08:32:48.698422Z",
         "firstSeen" : "2026-11-25T17:19:16.413877277Z",
@@ -3505,15 +3571,49 @@
       "vendor" : "WP Desk",
       "category" : "invoicing",
       "activeInstalls" : 700,
-      "latestVersion" : "2.6.3",
-      "lastUpdated" : "2026-11-17 11:03am GMT",
-      "apiTestedWp" : "7.1.5",
+      "latestVersion" : "2.6.5",
+      "lastUpdated" : "2026-12-03 11:12am GMT",
+      "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "7.4",
       "supportThreads" : 2,
       "supportThreadsResolved" : 2,
       "homepage" : "https://www.wpdesk.pl/sklep/faktury-ksef/",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
+        "version" : "2.6.5",
+        "released" : "2026-12-03T11:12:20.592993Z",
+        "firstSeen" : "2026-12-03T18:18:27.364743808Z",
+        "prerelease" : false,
+        "headers" : {
+          "pluginName" : "Flexible Invoices KSeF",
+          "version" : "2.6.5",
+          "license" : "GPL v2 or later",
+          "requiresPhp" : "7.4",
+          "requiresWp" : "6.4",
+          "wcRequires" : "11.0",
+          "wcTested" : "11.3",
+          "testedWp" : "7.2",
+          "stableTag" : "2.6.5",
+          "requiresPlugins" : [ ],
+          "changelogHead" : "= 2.6.5 - 2026-12-03 =\n* Added a dismissible notice about the free Commerce Legal plugin across the WordPress admin area."
+        },
+        "checksum" : {
+          "status" : "OK",
+          "filesChecked" : 1109,
+          "mismatched" : [ ],
+          "missing" : [ ],
+          "detail" : "all 1109 listed files checked: code files match"
+        },
+        "zipSha256" : "f10d395188c577cb086fa44307fe48a45990fdd5fca2494a195dbb23dfa38449",
+        "zipBytes" : 1776712,
+        "forum" : {
+          "topics7d" : 0,
+          "mentioningVersion" : 0,
+          "level" : "NONE",
+          "windowComplete" : false,
+          "sample" : [ ]
+        }
+      }, {
         "version" : "2.6.3",
         "released" : "2026-11-17T11:03:18.638982Z",
         "firstSeen" : "2026-11-17T17:22:44.781859058Z",
@@ -3914,7 +4014,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/iworks/omnibus/",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "3.0.5",
         "released" : "2026-10-22T08:13:20.518091Z",
@@ -4294,7 +4394,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/pay-now/paynow-woocommerce",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "2.5.13",
         "released" : "2026-11-06T09:27:55.133629Z",
@@ -4664,7 +4764,7 @@
       "supportThreads" : 4,
       "supportThreadsResolved" : 2,
       "homepage" : "https://www.wpdesk.pl/sk/pay-wp-plugin",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "2.3.3",
         "released" : "2026-11-23T14:00:21.691142Z",
@@ -5051,7 +5151,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://wordpress.org/plugins/platnosci-online-blue-media",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "5.1.2",
         "released" : "2026-11-30T16:25:55.261010Z",
@@ -5117,7 +5217,7 @@
           "topics7d" : 0,
           "mentioningVersion" : 0,
           "level" : "NONE",
-          "windowComplete" : false,
+          "windowComplete" : true,
           "sample" : [ ]
         }
       }, {
@@ -5492,7 +5592,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://trustmate.io",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "1.18.1",
         "released" : "2026-09-28T05:50:02.763574Z",
@@ -5838,7 +5938,7 @@
       "supportThreads" : 2,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/kkarpieszuk/wc-price-history",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "3.2.9",
         "released" : "2026-10-30T09:27:41.114804Z",
@@ -6226,7 +6326,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/PayU/woo-payu-payment-gateway",
-      "checkedAt" : "2026-12-03T06:45:09.819378792Z",
+      "checkedAt" : "2026-12-03T18:18:27.364743808Z",
       "releases" : [ {
         "version" : "2.12.3",
         "released" : "2026-11-30T09:16:16.383043Z",
@@ -6706,6 +6806,6 @@
       "activeSupportUntil" : "2021-11-28",
       "eol" : "2022-11-28"
     } ],
-    "checkedAt" : "2026-12-03T06:45:09.819378792Z"
+    "checkedAt" : "2026-12-03T18:18:27.364743808Z"
   }
 }
