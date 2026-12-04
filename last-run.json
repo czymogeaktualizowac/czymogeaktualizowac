@@ -1,21 +1,6 @@
 {
-  "at" : "2026-12-03T18:18:27.364743808Z",
-  "changes" : [ {
-    "kind" : "plugin-release",
-    "subject" : "inpost-for-woocommerce",
-    "version" : "2.0.2",
-    "detail" : "InPost for WooCommerce 2.0.2"
-  }, {
-    "kind" : "plugin-release",
-    "subject" : "dhl-polska",
-    "version" : "2.1.0",
-    "detail" : "DHL eCommerce Poland 2.1.0"
-  }, {
-    "kind" : "plugin-release",
-    "subject" : "ksef-for-flexible-invoices",
-    "version" : "2.6.5",
-    "detail" : "KSeF dla WooCommerce (WP Desk) 2.6.5"
-  } ],
+  "at" : "2026-12-04T05:31:14.516514383Z",
+  "changes" : [ ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
