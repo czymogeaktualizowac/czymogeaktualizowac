@@ -1,11 +1,6 @@
 {
-  "at" : "2026-12-04T17:23:15.681028557Z",
-  "changes" : [ {
-    "kind" : "wordpress-prerelease",
-    "subject" : "wordpress",
-    "version" : "7.2-RC5",
-    "detail" : "WordPress 7.2-RC5"
-  } ],
+  "at" : "2026-12-05T05:24:30.677599532Z",
+  "changes" : [ ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
