@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-07T05:37:27.740969427Z",
+  "generatedAt" : "2026-12-07T17:23:23.039757510Z",
   "plugins" : {
     "apaczka-pl" : {
       "slug" : "apaczka-pl",
@@ -14,7 +14,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://www.apaczka.com/zostan-sprzedawca",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "1.4.4",
         "released" : "2026-08-25T14:42:42.836877Z",
@@ -386,7 +386,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "1.4.7",
         "released" : "2026-08-25T13:53:21.825378Z",
@@ -744,7 +744,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://octol.io/dhl-polska",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "2.1.0",
         "released" : "2026-12-03T14:41:41.379819Z",
@@ -1202,7 +1202,7 @@
       "supportThreads" : 2,
       "supportThreadsResolved" : 2,
       "homepage" : "https://wordpress.org/plugins/flexible-invoices/",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "7.1.3",
         "released" : "2026-11-16T11:12:33.822632Z",
@@ -1593,7 +1593,7 @@
       "supportThreads" : 4,
       "supportThreadsResolved" : 3,
       "homepage" : "https://octol.io/fs-plugin-uri",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "6.13.10",
         "released" : "2026-12-01T02:01:27.647494Z",
@@ -2021,7 +2021,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://furgonetka.pl",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "1.9.11",
         "released" : "2026-11-26T11:01:22.621441Z",
@@ -2453,7 +2453,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "2.7.1",
         "released" : "2026-10-28T10:23:18.848148Z",
@@ -2821,7 +2821,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://imoje.pl",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "4.16.1",
         "released" : "2026-09-08T10:02:02.165483Z",
@@ -3174,7 +3174,7 @@
       "supportThreads" : 2,
       "supportThreadsResolved" : 0,
       "homepage" : "https://wordpress.org/plugins/inpost-for-woocommerce/",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "2.0.2",
         "released" : "2026-12-03T11:02:06.975883Z",
@@ -3578,7 +3578,7 @@
       "supportThreads" : 2,
       "supportThreadsResolved" : 2,
       "homepage" : "https://www.wpdesk.pl/sklep/faktury-ksef/",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "2.6.5",
         "released" : "2026-12-03T11:12:20.592993Z",
@@ -3607,11 +3607,15 @@
         "zipSha256" : "f10d395188c577cb086fa44307fe48a45990fdd5fca2494a195dbb23dfa38449",
         "zipBytes" : 1776712,
         "forum" : {
-          "topics7d" : 0,
+          "topics7d" : 1,
           "mentioningVersion" : 0,
-          "level" : "NONE",
+          "level" : "LOW",
           "windowComplete" : false,
-          "sample" : [ ]
+          "sample" : [ {
+            "title" : "[Flexible Invoices for WooCommerce - KSeF Add-on] Błąd generowania XML KSeF dla dostawy z VAT OSS — brak powiązania pozycji z zamó",
+            "link" : "https://wordpress.org/support/topic/blad-generowania-xml-ksef-dla-dostawy-z-vat-oss-brak-powiazania-pozycji-z-zamo/",
+            "date" : "2026-12-07T10:18:35Z"
+          } ]
         }
       }, {
         "version" : "2.6.3",
@@ -4014,7 +4018,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/iworks/omnibus/",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "3.0.5",
         "released" : "2026-10-22T08:13:20.518091Z",
@@ -4394,7 +4398,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/pay-now/paynow-woocommerce",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "2.5.13",
         "released" : "2026-11-06T09:27:55.133629Z",
@@ -4757,15 +4761,48 @@
       "vendor" : "Autopay",
       "category" : "payment",
       "activeInstalls" : 1000,
-      "latestVersion" : "2.3.3",
-      "lastUpdated" : "2026-11-23 2:00pm GMT",
-      "apiTestedWp" : "7.1.5",
+      "latestVersion" : "2.3.4",
+      "lastUpdated" : "2026-12-07 6:42am GMT",
+      "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "7.4",
       "supportThreads" : 4,
       "supportThreadsResolved" : 4,
       "homepage" : "https://www.wpdesk.pl/sk/pay-wp-plugin",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
+        "version" : "2.3.4",
+        "released" : "2026-12-07T06:42:13.036578Z",
+        "firstSeen" : "2026-12-07T17:23:23.039757510Z",
+        "prerelease" : false,
+        "headers" : {
+          "pluginName" : "Autopay for WooCommerce",
+          "version" : "2.3.4",
+          "requiresPhp" : "7.4",
+          "requiresWp" : "6.4",
+          "wcRequires" : "11.0",
+          "wcTested" : "11.4",
+          "testedWp" : "7.2",
+          "stableTag" : "2.3.4",
+          "requiresPlugins" : [ ],
+          "changelogHead" : "= 2.3.4 - 2026-12-07 =\n* Added support for WordPress 7.2\n* Added support for WooCommerce 11.4"
+        },
+        "checksum" : {
+          "status" : "OK",
+          "filesChecked" : 1212,
+          "mismatched" : [ ],
+          "missing" : [ ],
+          "detail" : "all 1212 listed files checked: code files match"
+        },
+        "zipSha256" : "e3a30d5cb4c0310200708ac0e88f5a8c6199a71e74ff659a593a5832d1ea74a2",
+        "zipBytes" : 1793803,
+        "forum" : {
+          "topics7d" : 0,
+          "mentioningVersion" : 0,
+          "level" : "NONE",
+          "windowComplete" : false,
+          "sample" : [ ]
+        }
+      }, {
         "version" : "2.3.3",
         "released" : "2026-11-23T14:00:21.691142Z",
         "firstSeen" : "2026-11-23T17:22:54.219408510Z",
@@ -5151,7 +5188,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://wordpress.org/plugins/platnosci-online-blue-media",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "5.1.2",
         "released" : "2026-11-30T16:25:55.261010Z",
@@ -5183,7 +5220,7 @@
           "topics7d" : 0,
           "mentioningVersion" : 0,
           "level" : "NONE",
-          "windowComplete" : false,
+          "windowComplete" : true,
           "sample" : [ ]
         }
       }, {
@@ -5592,7 +5629,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://trustmate.io",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "1.18.1",
         "released" : "2026-09-28T05:50:02.763574Z",
@@ -5938,7 +5975,7 @@
       "supportThreads" : 2,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/kkarpieszuk/wc-price-history",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "3.2.9",
         "released" : "2026-10-30T09:27:41.114804Z",
@@ -6326,7 +6363,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/PayU/woo-payu-payment-gateway",
-      "checkedAt" : "2026-12-07T05:37:27.740969427Z",
+      "checkedAt" : "2026-12-07T17:23:23.039757510Z",
       "releases" : [ {
         "version" : "2.12.3",
         "released" : "2026-11-30T09:16:16.383043Z",
@@ -6358,7 +6395,7 @@
           "topics7d" : 0,
           "mentioningVersion" : 0,
           "level" : "NONE",
-          "windowComplete" : false,
+          "windowComplete" : true,
           "sample" : [ ]
         }
       }, {
@@ -6750,12 +6787,12 @@
     "wp" : {
       "latest" : "7.1.5",
       "previousMajorLatest" : "7.0.9",
-      "development" : "7.2-RC5"
+      "development" : "7.2-RC6"
     },
     "woo" : {
       "latest" : "11.3.1",
       "previousMajorLatest" : "11.2.2",
-      "prerelease" : "11.4.0-beta.1"
+      "prerelease" : "11.4.0-beta.2"
     },
     "php" : [ {
       "cycle" : "8.6",
@@ -6806,6 +6843,6 @@
       "activeSupportUntil" : "2021-11-28",
       "eol" : "2022-11-28"
     } ],
-    "checkedAt" : "2026-12-07T05:37:27.740969427Z"
+    "checkedAt" : "2026-12-07T17:23:23.039757510Z"
   }
 }
