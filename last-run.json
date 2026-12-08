@@ -1,21 +1,6 @@
 {
-  "at" : "2026-12-07T17:23:23.039757510Z",
-  "changes" : [ {
-    "kind" : "plugin-release",
-    "subject" : "pay-wp",
-    "version" : "2.3.4",
-    "detail" : "Autopay dla WooCommerce 2.3.4"
-  }, {
-    "kind" : "wordpress-prerelease",
-    "subject" : "wordpress",
-    "version" : "7.2-RC6",
-    "detail" : "WordPress 7.2-RC6"
-  }, {
-    "kind" : "woocommerce-prerelease",
-    "subject" : "woocommerce",
-    "version" : "11.4.0-beta.2",
-    "detail" : "WooCommerce 11.4.0-beta.2"
-  } ],
+  "at" : "2026-12-08T05:26:26.667553145Z",
+  "changes" : [ ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
