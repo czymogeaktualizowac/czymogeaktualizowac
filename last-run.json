@@ -1,16 +1,6 @@
 {
-  "at" : "2026-12-08T17:27:00.179330467Z",
-  "changes" : [ {
-    "kind" : "plugin-release",
-    "subject" : "flexible-invoices",
-    "version" : "7.1.5",
-    "detail" : "Flexible Invoices 7.1.5"
-  }, {
-    "kind" : "wordpress-release",
-    "subject" : "wordpress",
-    "version" : "7.2",
-    "detail" : "WordPress 7.2"
-  } ],
+  "at" : "2026-12-09T05:57:49.163391385Z",
+  "changes" : [ ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
