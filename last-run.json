@@ -1,6 +1,16 @@
 {
-  "at" : "2026-12-10T06:04:44.434607644Z",
-  "changes" : [ ],
+  "at" : "2026-12-11T08:07:23.156602715Z",
+  "changes" : [ {
+    "kind" : "plugin-release",
+    "subject" : "flexible-shipping",
+    "version" : "6.13.11",
+    "detail" : "Flexible Shipping 6.13.11"
+  }, {
+    "kind" : "woocommerce-release",
+    "subject" : "woocommerce",
+    "version" : "11.3.2",
+    "detail" : "WooCommerce 11.3.2"
+  } ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
