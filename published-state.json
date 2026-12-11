@@ -1,11 +1,11 @@
 {
-  "at" : "2026-12-10T06:05:56.806289851Z",
+  "at" : "2026-12-11T08:16:32.223065081Z",
   "latestVersion" : {
     "apaczka-pl" : "1.4.4",
     "apaczka-pl-mapa-punktow" : "1.4.7",
     "dhl-polska" : "2.1.0",
     "flexible-invoices" : "7.1.6",
-    "flexible-shipping" : "6.13.10",
+    "flexible-shipping" : "6.13.11",
     "furgonetka" : "1.9.11",
     "globkurier" : "2.7.1",
     "imoje" : "4.16.1",
@@ -38,7 +38,7 @@
     "wc-price-history" : "ok",
     "woo-payu-payment-gateway" : "bad"
   },
-  "woo" : "11.3.1",
+  "woo" : "11.3.2",
   "wooPre" : "11.4.0-beta.2",
   "wp" : "7.2",
   "php" : "8.6.0"
