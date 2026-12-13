@@ -28,7 +28,14 @@ jobs:
           java-version: "21"
           cache: maven
       - name: Unit tests and package
-        run: mvn -B verify
+        # Retried: Maven Central rate-limits shared runner IPs (HTTP 429). A genuinely failing test fails all 3 attempts.
+        run: |
+          for attempt in 1 2 3; do
+            mvn -B verify && exit 0
+            echo "::warning title=maven::attempt $attempt of 3 failed, retrying in 30 s"
+            sleep 30
+          done
+          exit 1
       # unknown keys, wrong symbols ("lastest"), bad regexes, embargo decisions for untracked releases
       - name: Validate config
         run: java -jar app/target/czymogeaktualizowac.jar validate

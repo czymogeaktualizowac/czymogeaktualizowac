@@ -48,7 +48,16 @@ jobs:
           java-version: "21"
           cache: maven
       # with tests: a build that fails its tests never reaches the lab or the public site (lab/publish depend on watch)
-      - run: mvn -B -q package
+      # Retried: Maven Central rate-limits shared runner IPs (HTTP 429) and one failed download would otherwise block
+      # lab and publish. A genuinely failing test fails all 3 attempts (about 1.5 min longer), so nothing slips through.
+      - name: Build and test
+        run: |
+          for attempt in 1 2 3; do
+            mvn -B -q package && exit 0
+            echo "::warning title=maven::attempt $attempt of 3 failed, retrying in 30 s"
+            sleep 30
+          done
+          exit 1
       - name: Validate config
         run: java -jar app/target/czymogeaktualizowac.jar validate
       - name: Watch WordPress.org
@@ -121,7 +130,14 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
-      - run: mvn -B -q -DskipTests package
+      - name: Build (retried on download errors, see watch)
+        run: |
+          for attempt in 1 2 3; do
+            mvn -B -q -DskipTests package && exit 0
+            echo "::warning title=maven::attempt $attempt of 3 failed, retrying in 30 s"
+            sleep 30
+          done
+          exit 1
       - run: java -cp app/target/czymogeaktualizowac.jar com.microsoft.playwright.CLI install --with-deps chromium
       - run: java -jar app/target/czymogeaktualizowac.jar lab prepare
       - name: Run profiles P1-P3 (solo), then P3 in the full stack
@@ -185,7 +201,14 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
-      - run: mvn -B -q -DskipTests package
+      - name: Build (retried on download errors, see watch)
+        run: |
+          for attempt in 1 2 3; do
+            mvn -B -q -DskipTests package && exit 0
+            echo "::warning title=maven::attempt $attempt of 3 failed, retrying in 30 s"
+            sleep 30
+          done
+          exit 1
       # drafts go to the data branch (committed below), so nothing is lost while no mail provider is connected;
       # publish --mark-published then moves the baseline on. Once a provider sends mail, advance the baseline only
       # after a successful send (see README "Not done").
