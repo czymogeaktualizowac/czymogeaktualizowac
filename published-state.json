@@ -1,5 +1,5 @@
 {
-  "at" : "2026-12-13T06:31:20.485768491Z",
+  "at" : "2026-12-15T12:55:25.532361823Z",
   "latestVersion" : {
     "apaczka-pl" : "1.4.4",
     "apaczka-pl-mapa-punktow" : "1.4.7",
@@ -7,7 +7,7 @@
     "flexible-invoices" : "7.1.6",
     "flexible-shipping" : "6.13.11",
     "furgonetka" : "1.9.11",
-    "globkurier" : "2.7.1",
+    "globkurier" : "2.7.2",
     "imoje" : "4.16.1",
     "inpost-for-woocommerce" : "2.0.2",
     "ksef-for-flexible-invoices" : "2.6.5",
@@ -39,7 +39,7 @@
     "woo-payu-payment-gateway" : "bad"
   },
   "woo" : "11.3.2",
-  "wooPre" : "11.4.0-beta.2",
+  "wooPre" : "11.4.0-rc.2",
   "wp" : "7.2",
   "php" : "8.6.0"
 }
