@@ -1,6 +1,11 @@
 {
-  "at" : "2026-12-16T07:43:50.138754278Z",
-  "changes" : [ ],
+  "at" : "2026-12-16T23:07:16.784539127Z",
+  "changes" : [ {
+    "kind" : "plugin-release",
+    "subject" : "dhl-polska",
+    "version" : "2.1.1",
+    "detail" : "DHL eCommerce Poland 2.1.1"
+  } ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
