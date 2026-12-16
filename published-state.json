@@ -1,9 +1,9 @@
 {
-  "at" : "2026-12-16T07:44:53.801953877Z",
+  "at" : "2026-12-16T23:15:58.894897497Z",
   "latestVersion" : {
     "apaczka-pl" : "1.4.4",
     "apaczka-pl-mapa-punktow" : "1.4.7",
-    "dhl-polska" : "2.1.0",
+    "dhl-polska" : "2.1.1",
     "flexible-invoices" : "7.1.6",
     "flexible-shipping" : "6.13.11",
     "furgonetka" : "1.9.11",
