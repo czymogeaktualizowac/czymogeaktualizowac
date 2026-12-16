@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-15T12:48:09.980409070Z",
+  "generatedAt" : "2026-12-16T07:43:50.138754278Z",
   "plugins" : {
     "apaczka-pl" : {
       "slug" : "apaczka-pl",
@@ -14,7 +14,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://www.apaczka.com/zostan-sprzedawca",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "1.4.4",
         "released" : "2026-08-25T14:42:42.836877Z",
@@ -386,7 +386,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "1.4.7",
         "released" : "2026-08-25T13:53:21.825378Z",
@@ -744,7 +744,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://octol.io/dhl-polska",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "2.1.0",
         "released" : "2026-12-03T14:41:41.379819Z",
@@ -1202,7 +1202,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 1,
       "homepage" : "https://wordpress.org/plugins/flexible-invoices/",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "7.1.6",
         "released" : "2026-12-09T09:17:59.802900Z",
@@ -1659,7 +1659,7 @@
       "supportThreads" : 4,
       "supportThreadsResolved" : 4,
       "homepage" : "https://octol.io/fs-plugin-uri",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "6.13.11",
         "released" : "2026-12-10T11:19:39.927540Z",
@@ -2120,7 +2120,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://furgonetka.pl",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "1.9.11",
         "released" : "2026-11-26T11:01:22.621441Z",
@@ -2552,7 +2552,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "2.7.2",
         "released" : "2026-12-14T11:04:12.677841Z",
@@ -2952,7 +2952,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://imoje.pl",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "4.16.1",
         "released" : "2026-09-08T10:02:02.165483Z",
@@ -3305,7 +3305,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://wordpress.org/plugins/inpost-for-woocommerce/",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "2.0.2",
         "released" : "2026-12-03T11:02:06.975883Z",
@@ -3709,7 +3709,7 @@
       "supportThreads" : 3,
       "supportThreadsResolved" : 2,
       "homepage" : "https://www.wpdesk.pl/sklep/faktury-ksef/",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "2.6.5",
         "released" : "2026-12-03T11:12:20.592993Z",
@@ -4149,7 +4149,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/iworks/omnibus/",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "3.0.5",
         "released" : "2026-10-22T08:13:20.518091Z",
@@ -4529,7 +4529,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/pay-now/paynow-woocommerce",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "2.5.13",
         "released" : "2026-11-06T09:27:55.133629Z",
@@ -4899,7 +4899,7 @@
       "supportThreads" : 4,
       "supportThreadsResolved" : 4,
       "homepage" : "https://www.wpdesk.pl/sk/pay-wp-plugin",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "2.3.4",
         "released" : "2026-12-07T06:42:13.036578Z",
@@ -5319,7 +5319,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://wordpress.org/plugins/platnosci-online-blue-media",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "5.1.2",
         "released" : "2026-11-30T16:25:55.261010Z",
@@ -5760,7 +5760,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://trustmate.io",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "1.18.1",
         "released" : "2026-09-28T05:50:02.763574Z",
@@ -6106,7 +6106,7 @@
       "supportThreads" : 2,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/kkarpieszuk/wc-price-history",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "3.2.9",
         "released" : "2026-10-30T09:27:41.114804Z",
@@ -6494,7 +6494,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/PayU/woo-payu-payment-gateway",
-      "checkedAt" : "2026-12-15T12:48:09.980409070Z",
+      "checkedAt" : "2026-12-16T07:43:50.138754278Z",
       "releases" : [ {
         "version" : "2.12.3",
         "released" : "2026-11-30T09:16:16.383043Z",
@@ -6973,6 +6973,6 @@
       "activeSupportUntil" : "2021-11-28",
       "eol" : "2022-11-28"
     } ],
-    "checkedAt" : "2026-12-15T12:48:09.980409070Z"
+    "checkedAt" : "2026-12-16T07:43:50.138754278Z"
   }
 }

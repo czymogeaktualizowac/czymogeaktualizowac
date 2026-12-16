@@ -1,16 +1,6 @@
 {
-  "at" : "2026-12-15T12:48:09.980409070Z",
-  "changes" : [ {
-    "kind" : "plugin-release",
-    "subject" : "globkurier",
-    "version" : "2.7.2",
-    "detail" : "GlobKurier 2.7.2"
-  }, {
-    "kind" : "woocommerce-prerelease",
-    "subject" : "woocommerce",
-    "version" : "11.4.0-rc.2",
-    "detail" : "WooCommerce 11.4.0-rc.2"
-  } ],
+  "at" : "2026-12-16T07:43:50.138754278Z",
+  "changes" : [ ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
