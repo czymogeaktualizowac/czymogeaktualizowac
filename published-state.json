@@ -1,10 +1,10 @@
 {
-  "at" : "2026-12-17T11:12:21.361742648Z",
+  "at" : "2026-12-17T20:47:59.379606121Z",
   "latestVersion" : {
     "apaczka-pl" : "1.4.4",
     "apaczka-pl-mapa-punktow" : "1.4.7",
     "dhl-polska" : "2.1.1",
-    "flexible-invoices" : "7.1.6",
+    "flexible-invoices" : "7.1.7",
     "flexible-shipping" : "6.13.12",
     "furgonetka" : "1.9.11",
     "globkurier" : "2.7.2",
@@ -14,7 +14,7 @@
     "omnibus" : "3.0.5",
     "pay-by-paynow-pl" : "2.5.13",
     "pay-wp" : "2.3.4",
-    "platnosci-online-blue-media" : "5.1.2",
+    "platnosci-online-blue-media" : "5.2.0",
     "trustmate-io-integration-for-woocommerce" : "1.18.1",
     "wc-price-history" : "3.2.9",
     "woo-payu-payment-gateway" : "2.12.3"
@@ -33,13 +33,12 @@
     "omnibus" : "ok",
     "pay-by-paynow-pl" : "ok",
     "pay-wp" : "ok",
-    "platnosci-online-blue-media" : "ok",
+    "platnosci-online-blue-media" : "warn",
     "trustmate-io-integration-for-woocommerce" : "ok",
     "wc-price-history" : "ok",
     "woo-payu-payment-gateway" : "bad"
   },
-  "woo" : "11.3.2",
-  "wooPre" : "11.4.0-rc.2",
+  "woo" : "11.4.1",
   "wp" : "7.2",
   "php" : "8.6.0"
 }
