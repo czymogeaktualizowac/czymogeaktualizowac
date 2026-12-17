@@ -1,10 +1,20 @@
 {
-  "at" : "2026-12-17T11:03:25.242795687Z",
+  "at" : "2026-12-17T20:38:36.933973099Z",
   "changes" : [ {
     "kind" : "plugin-release",
-    "subject" : "flexible-shipping",
-    "version" : "6.13.12",
-    "detail" : "Flexible Shipping 6.13.12"
+    "subject" : "platnosci-online-blue-media",
+    "version" : "5.2.0",
+    "detail" : "Autopay (Blue Media) 5.2.0"
+  }, {
+    "kind" : "plugin-release",
+    "subject" : "flexible-invoices",
+    "version" : "7.1.7",
+    "detail" : "Flexible Invoices 7.1.7"
+  }, {
+    "kind" : "woocommerce-release",
+    "subject" : "woocommerce",
+    "version" : "11.4.1",
+    "detail" : "WooCommerce 11.4.1"
   } ],
   "errors" : [ ],
   "pluginsOk" : 17,
