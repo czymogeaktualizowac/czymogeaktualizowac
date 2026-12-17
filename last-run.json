@@ -1,10 +1,10 @@
 {
-  "at" : "2026-12-16T23:07:16.784539127Z",
+  "at" : "2026-12-17T11:03:25.242795687Z",
   "changes" : [ {
     "kind" : "plugin-release",
-    "subject" : "dhl-polska",
-    "version" : "2.1.1",
-    "detail" : "DHL eCommerce Poland 2.1.1"
+    "subject" : "flexible-shipping",
+    "version" : "6.13.12",
+    "detail" : "Flexible Shipping 6.13.12"
   } ],
   "errors" : [ ],
   "pluginsOk" : 17,
