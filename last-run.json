@@ -1,20 +1,10 @@
 {
-  "at" : "2026-12-17T20:38:36.933973099Z",
+  "at" : "2026-12-18T10:38:56.341056948Z",
   "changes" : [ {
     "kind" : "plugin-release",
-    "subject" : "platnosci-online-blue-media",
-    "version" : "5.2.0",
-    "detail" : "Autopay (Blue Media) 5.2.0"
-  }, {
-    "kind" : "plugin-release",
-    "subject" : "flexible-invoices",
-    "version" : "7.1.7",
-    "detail" : "Flexible Invoices 7.1.7"
-  }, {
-    "kind" : "woocommerce-release",
-    "subject" : "woocommerce",
-    "version" : "11.4.1",
-    "detail" : "WooCommerce 11.4.1"
+    "subject" : "woo-payu-payment-gateway",
+    "version" : "2.12.4",
+    "detail" : "PayU (Woo) 2.12.4"
   } ],
   "errors" : [ ],
   "pluginsOk" : 17,
