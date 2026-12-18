@@ -1,11 +1,6 @@
 {
-  "at" : "2026-12-18T10:38:56.341056948Z",
-  "changes" : [ {
-    "kind" : "plugin-release",
-    "subject" : "woo-payu-payment-gateway",
-    "version" : "2.12.4",
-    "detail" : "PayU (Woo) 2.12.4"
-  } ],
+  "at" : "2026-12-18T20:36:55.824697838Z",
+  "changes" : [ ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
