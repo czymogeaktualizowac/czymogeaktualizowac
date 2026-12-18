@@ -1,0 +1,327 @@
+{
+  "pluginSlug" : "woo-payu-payment-gateway",
+  "pluginVersion" : "2.12.4",
+  "runs" : [ {
+    "pluginSlug" : "woo-payu-payment-gateway",
+    "pluginVersion" : "2.12.4",
+    "profileId" : "P1",
+    "mode" : "solo",
+    "checkout" : "classic",
+    "php" : "8.1",
+    "wp" : "7.1.5",
+    "woo" : "11.3.2",
+    "startedAt" : "2026-12-18T10:42:27.615458475Z",
+    "finishedAt" : "2026-12-18T10:43:45.116835296Z",
+    "levels" : [ {
+      "level" : "L0",
+      "status" : "PASS",
+      "detail" : "wtyczka zainstalowana i aktywna; strona główna, sklep i koszyk odpowiadają 200 bez błędów krytycznych; dziennik PHP: 0 błędów krytycznych",
+      "durationMs" : 2734
+    }, {
+      "level" : "L1",
+      "status" : "PASS",
+      "detail" : "koszyk pokazuje produkt, strona zamówienia (klasyczna) wczytana z formularzem",
+      "durationMs" : 1018
+    }, {
+      "level" : "L2",
+      "status" : "PASS",
+      "detail" : "zamówienie testowe (płatność przy odbiorze) złożone, strona potwierdzenia wczytana",
+      "durationMs" : 1364
+    }, {
+      "level" : "L3",
+      "status" : "FAIL",
+      "detail" : "brak przekierowania do bramki (krok: oczekiwanie na przekierowanie do bramki, strona: localhost/, komunikat sklepu: \"Payment error: ERROR_VALUE_INVALID - Invalid field value (400)\"): Timeout 45000ms exceeded",
+      "durationMs" : 47574
+    }, {
+      "level" : "L4",
+      "status" : "SKIPPED",
+      "detail" : "nie dotyczy wtyczek z kategorii payment",
+      "durationMs" : 0
+    } ],
+    "highestPassed" : "L2",
+    "notes" : "błąd potwierdzony w powtórzonym teście",
+    "logExcerpt" : [ ],
+    "environment" : {
+      "databaseImage" : "mariadb:11.4@sha256:5e73baf8179b29f115101bb102763a47a017361f3e9792daccba6646c3ab1532",
+      "plugins" : "woocommerce@11.3.2",
+      "wordpressImage" : "wordpress:php8.1-apache@sha256:f73396626d2f1b89d4c556917c15f55cfcc6b5f80595205516e490f0f04015e4",
+      "wpCli" : "2.12.0"
+    }
+  }, {
+    "pluginSlug" : "woo-payu-payment-gateway",
+    "pluginVersion" : "2.12.4",
+    "profileId" : "P2",
+    "mode" : "solo",
+    "checkout" : "block",
+    "php" : "8.2",
+    "wp" : "7.2",
+    "woo" : "11.4.1",
+    "startedAt" : "2026-12-18T10:47:42.074762720Z",
+    "finishedAt" : "2026-12-18T10:49:04.148068146Z",
+    "levels" : [ {
+      "level" : "L0",
+      "status" : "PASS",
+      "detail" : "wtyczka zainstalowana i aktywna; strona główna, sklep i koszyk odpowiadają 200 bez błędów krytycznych; dziennik PHP: 0 błędów krytycznych",
+      "durationMs" : 2547
+    }, {
+      "level" : "L1",
+      "status" : "PASS",
+      "detail" : "koszyk pokazuje produkt, strona zamówienia (blokowa) wczytana z formularzem",
+      "durationMs" : 1291
+    }, {
+      "level" : "L2",
+      "status" : "PASS",
+      "detail" : "zamówienie testowe (płatność przy odbiorze) złożone, strona potwierdzenia wczytana",
+      "durationMs" : 2629
+    }, {
+      "level" : "L3",
+      "status" : "FAIL",
+      "detail" : "brak przekierowania do bramki (krok: oczekiwanie na przekierowanie do bramki, strona: localhost/, komunikat sklepu: \"Please fix the following error before continuing Payment error: ERROR_VALUE_INVALID - Invalid field value (400)\"): Timeout 45000ms exceeded",
+      "durationMs" : 49008
+    }, {
+      "level" : "L4",
+      "status" : "SKIPPED",
+      "detail" : "nie dotyczy wtyczek z kategorii payment",
+      "durationMs" : 0
+    } ],
+    "highestPassed" : "L2",
+    "notes" : "błąd potwierdzony w powtórzonym teście",
+    "logExcerpt" : [ ],
+    "environment" : {
+      "databaseImage" : "mariadb:11.4@sha256:5e73baf8179b29f115101bb102763a47a017361f3e9792daccba6646c3ab1532",
+      "plugins" : "woocommerce@11.4.1",
+      "wordpressImage" : "wordpress:php8.2-apache@sha256:711d21577e92006780f6c370993795af0170238a0f1ffc028ea69bd2c2565ec7",
+      "wpCli" : "2.12.0"
+    }
+  }, {
+    "pluginSlug" : "woo-payu-payment-gateway",
+    "pluginVersion" : "2.12.4",
+    "profileId" : "P2",
+    "mode" : "solo",
+    "checkout" : "classic",
+    "php" : "8.2",
+    "wp" : "7.2",
+    "woo" : "11.4.1",
+    "startedAt" : "2026-12-18T10:45:01.964053292Z",
+    "finishedAt" : "2026-12-18T10:46:19.474799541Z",
+    "levels" : [ {
+      "level" : "L0",
+      "status" : "PASS",
+      "detail" : "wtyczka zainstalowana i aktywna; strona główna, sklep i koszyk odpowiadają 200 bez błędów krytycznych; dziennik PHP: 0 błędów krytycznych",
+      "durationMs" : 2668
+    }, {
+      "level" : "L1",
+      "status" : "PASS",
+      "detail" : "koszyk pokazuje produkt, strona zamówienia (klasyczna) wczytana z formularzem",
+      "durationMs" : 989
+    }, {
+      "level" : "L2",
+      "status" : "PASS",
+      "detail" : "zamówienie testowe (płatność przy odbiorze) złożone, strona potwierdzenia wczytana",
+      "durationMs" : 1331
+    }, {
+      "level" : "L3",
+      "status" : "FAIL",
+      "detail" : "brak przekierowania do bramki (krok: oczekiwanie na przekierowanie do bramki, strona: localhost/, komunikat sklepu: \"Payment error: ERROR_VALUE_INVALID - Invalid field value (400)\"): Timeout 45000ms exceeded",
+      "durationMs" : 47601
+    }, {
+      "level" : "L4",
+      "status" : "SKIPPED",
+      "detail" : "nie dotyczy wtyczek z kategorii payment",
+      "durationMs" : 0
+    } ],
+    "highestPassed" : "L2",
+    "notes" : "błąd potwierdzony w powtórzonym teście",
+    "logExcerpt" : [ ],
+    "environment" : {
+      "databaseImage" : "mariadb:11.4@sha256:5e73baf8179b29f115101bb102763a47a017361f3e9792daccba6646c3ab1532",
+      "plugins" : "woocommerce@11.4.1",
+      "wordpressImage" : "wordpress:php8.2-apache@sha256:711d21577e92006780f6c370993795af0170238a0f1ffc028ea69bd2c2565ec7",
+      "wpCli" : "2.12.0"
+    }
+  }, {
+    "pluginSlug" : "woo-payu-payment-gateway",
+    "pluginVersion" : "2.12.4",
+    "profileId" : "P3",
+    "mode" : "solo",
+    "checkout" : "block",
+    "php" : "8.3",
+    "wp" : "7.2",
+    "woo" : "11.4.1",
+    "startedAt" : "2026-12-18T10:52:56.112824364Z",
+    "finishedAt" : "2026-12-18T10:54:15.556118248Z",
+    "levels" : [ {
+      "level" : "L0",
+      "status" : "PASS",
+      "detail" : "wtyczka zainstalowana i aktywna; strona główna, sklep i koszyk odpowiadają 200 bez błędów krytycznych; dziennik PHP: 0 błędów krytycznych",
+      "durationMs" : 2728
+    }, {
+      "level" : "L1",
+      "status" : "PASS",
+      "detail" : "koszyk pokazuje produkt, strona zamówienia (blokowa) wczytana z formularzem",
+      "durationMs" : 1347
+    }, {
+      "level" : "L2",
+      "status" : "PASS",
+      "detail" : "zamówienie testowe (płatność przy odbiorze) złożone, strona potwierdzenia wczytana",
+      "durationMs" : 2730
+    }, {
+      "level" : "L3",
+      "status" : "FAIL",
+      "detail" : "brak przekierowania do bramki (krok: oczekiwanie na przekierowanie do bramki, strona: localhost/, komunikat sklepu: \"Please fix the following error before continuing Payment error: ERROR_VALUE_INVALID - Invalid field value (400)\"): Timeout 45000ms exceeded",
+      "durationMs" : 49012
+    }, {
+      "level" : "L4",
+      "status" : "SKIPPED",
+      "detail" : "nie dotyczy wtyczek z kategorii payment",
+      "durationMs" : 0
+    } ],
+    "highestPassed" : "L2",
+    "notes" : "błąd potwierdzony w powtórzonym teście",
+    "logExcerpt" : [ ],
+    "environment" : {
+      "databaseImage" : "mariadb:11.4@sha256:5e73baf8179b29f115101bb102763a47a017361f3e9792daccba6646c3ab1532",
+      "plugins" : "woocommerce@11.4.1",
+      "wordpressImage" : "wordpress:php8.3-apache@sha256:15195799455c0440e34e4890478c0f1af26350ce166df93a402c1affb4fa0695",
+      "wpCli" : "2.12.0"
+    }
+  }, {
+    "pluginSlug" : "woo-payu-payment-gateway",
+    "pluginVersion" : "2.12.4",
+    "profileId" : "P3",
+    "mode" : "solo",
+    "checkout" : "classic",
+    "php" : "8.3",
+    "wp" : "7.2",
+    "woo" : "11.4.1",
+    "startedAt" : "2026-12-18T10:50:18.913047091Z",
+    "finishedAt" : "2026-12-18T10:51:36.096143039Z",
+    "levels" : [ {
+      "level" : "L0",
+      "status" : "PASS",
+      "detail" : "wtyczka zainstalowana i aktywna; strona główna, sklep i koszyk odpowiadają 200 bez błędów krytycznych; dziennik PHP: 0 błędów krytycznych",
+      "durationMs" : 2733
+    }, {
+      "level" : "L1",
+      "status" : "PASS",
+      "detail" : "koszyk pokazuje produkt, strona zamówienia (klasyczna) wczytana z formularzem",
+      "durationMs" : 965
+    }, {
+      "level" : "L2",
+      "status" : "PASS",
+      "detail" : "zamówienie testowe (płatność przy odbiorze) złożone, strona potwierdzenia wczytana",
+      "durationMs" : 1332
+    }, {
+      "level" : "L3",
+      "status" : "FAIL",
+      "detail" : "brak przekierowania do bramki (krok: oczekiwanie na przekierowanie do bramki, strona: localhost/, komunikat sklepu: \"Payment error: ERROR_VALUE_INVALID - Invalid field value (400)\"): Timeout 45000ms exceeded",
+      "durationMs" : 47083
+    }, {
+      "level" : "L4",
+      "status" : "SKIPPED",
+      "detail" : "nie dotyczy wtyczek z kategorii payment",
+      "durationMs" : 0
+    } ],
+    "highestPassed" : "L2",
+    "notes" : "błąd potwierdzony w powtórzonym teście",
+    "logExcerpt" : [ ],
+    "environment" : {
+      "databaseImage" : "mariadb:11.4@sha256:5e73baf8179b29f115101bb102763a47a017361f3e9792daccba6646c3ab1532",
+      "plugins" : "woocommerce@11.4.1",
+      "wordpressImage" : "wordpress:php8.3-apache@sha256:15195799455c0440e34e4890478c0f1af26350ce166df93a402c1affb4fa0695",
+      "wpCli" : "2.12.0"
+    }
+  }, {
+    "pluginSlug" : "woo-payu-payment-gateway",
+    "pluginVersion" : "2.12.4",
+    "profileId" : "P3",
+    "mode" : "stack",
+    "checkout" : "block",
+    "php" : "8.3",
+    "wp" : "7.2",
+    "woo" : "11.4.1",
+    "startedAt" : "2026-12-18T10:59:48.487159491Z",
+    "finishedAt" : "2026-12-18T11:01:38.896584397Z",
+    "levels" : [ {
+      "level" : "L0",
+      "status" : "PASS",
+      "detail" : "wtyczka zainstalowana i aktywna; strona główna, sklep i koszyk odpowiadają 200 bez błędów krytycznych; dziennik PHP: 0 błędów krytycznych",
+      "durationMs" : 3305
+    }, {
+      "level" : "L1",
+      "status" : "PASS",
+      "detail" : "koszyk pokazuje produkt, strona zamówienia (blokowa) wczytana z formularzem",
+      "durationMs" : 2622
+    }, {
+      "level" : "L2",
+      "status" : "PASS",
+      "detail" : "zamówienie testowe (płatność przy odbiorze) złożone, strona potwierdzenia wczytana",
+      "durationMs" : 2960
+    }, {
+      "level" : "L3",
+      "status" : "FAIL",
+      "detail" : "brak przekierowania do bramki (krok: oczekiwanie na przekierowanie do bramki, strona: localhost/, komunikat sklepu: \"Please fix the following error before continuing Payment error: ERROR_VALUE_INVALID - Invalid field value (400)\"): Timeout 45000ms exceeded",
+      "durationMs" : 49237
+    }, {
+      "level" : "L4",
+      "status" : "SKIPPED",
+      "detail" : "nie dotyczy wtyczek z kategorii payment",
+      "durationMs" : 0
+    } ],
+    "highestPassed" : "L2",
+    "notes" : "błąd potwierdzony w powtórzonym teście",
+    "logExcerpt" : [ ],
+    "environment" : {
+      "databaseImage" : "mariadb:11.4@sha256:5e73baf8179b29f115101bb102763a47a017361f3e9792daccba6646c3ab1532",
+      "plugins" : "apaczka-pl-mapa-punktow@1.4.7,apaczka-pl@1.4.4,dhl-polska@2.1.1,flexible-invoices@7.1.7,flexible-shipping@6.13.12,furgonetka@1.9.11,globkurier@2.7.2,imoje@4.16.1,inpost-for-woocommerce@2.0.2,ksef-for-flexible-invoices@2.6.5,pay-by-paynow-pl@2.5.13,pay-wp@2.3.4,platnosci-online-blue-media@5.2.0,trustmate-io-integration-for-woocommerce@1.18.1,wc-price-history@3.2.9,woocommerce@11.4.1",
+      "wordpressImage" : "wordpress:php8.3-apache@sha256:15195799455c0440e34e4890478c0f1af26350ce166df93a402c1affb4fa0695",
+      "wpCli" : "2.12.0"
+    }
+  }, {
+    "pluginSlug" : "woo-payu-payment-gateway",
+    "pluginVersion" : "2.12.4",
+    "profileId" : "P3",
+    "mode" : "stack",
+    "checkout" : "classic",
+    "php" : "8.3",
+    "wp" : "7.2",
+    "woo" : "11.4.1",
+    "startedAt" : "2026-12-18T10:56:15.323458382Z",
+    "finishedAt" : "2026-12-18T10:58:00.675933645Z",
+    "levels" : [ {
+      "level" : "L0",
+      "status" : "PASS",
+      "detail" : "wtyczka zainstalowana i aktywna; strona główna, sklep i koszyk odpowiadają 200 bez błędów krytycznych; dziennik PHP: 0 błędów krytycznych",
+      "durationMs" : 3187
+    }, {
+      "level" : "L1",
+      "status" : "PASS",
+      "detail" : "koszyk pokazuje produkt, strona zamówienia (klasyczna) wczytana z formularzem (informacyjnie: 1 wyjątków JS i 1 błędów konsoli niezwiązanych jednoznacznie z wtyczką)",
+      "durationMs" : 4683
+    }, {
+      "level" : "L2",
+      "status" : "PASS",
+      "detail" : "zamówienie testowe (płatność przy odbiorze) złożone, strona potwierdzenia wczytana",
+      "durationMs" : 2325
+    }, {
+      "level" : "L3",
+      "status" : "FAIL",
+      "detail" : "brak przekierowania do bramki (krok: oczekiwanie na przekierowanie do bramki, strona: localhost/, komunikat sklepu: \"Payment error: ERROR_VALUE_INVALID - Invalid field value (400)\"): Timeout 45000ms exceeded",
+      "durationMs" : 48144
+    }, {
+      "level" : "L4",
+      "status" : "SKIPPED",
+      "detail" : "nie dotyczy wtyczek z kategorii payment",
+      "durationMs" : 0
+    } ],
+    "highestPassed" : "L2",
+    "notes" : "błąd potwierdzony w powtórzonym teście",
+    "logExcerpt" : [ ],
+    "environment" : {
+      "databaseImage" : "mariadb:11.4@sha256:5e73baf8179b29f115101bb102763a47a017361f3e9792daccba6646c3ab1532",
+      "plugins" : "apaczka-pl-mapa-punktow@1.4.7,apaczka-pl@1.4.4,dhl-polska@2.1.1,flexible-invoices@7.1.7,flexible-shipping@6.13.12,furgonetka@1.9.11,globkurier@2.7.2,imoje@4.16.1,inpost-for-woocommerce@2.0.2,ksef-for-flexible-invoices@2.6.5,pay-by-paynow-pl@2.5.13,pay-wp@2.3.4,platnosci-online-blue-media@5.2.0,trustmate-io-integration-for-woocommerce@1.18.1,wc-price-history@3.2.9,woocommerce@11.4.1",
+      "wordpressImage" : "wordpress:php8.3-apache@sha256:15195799455c0440e34e4890478c0f1af26350ce166df93a402c1affb4fa0695",
+      "wpCli" : "2.12.0"
+    }
+  } ]
+}
