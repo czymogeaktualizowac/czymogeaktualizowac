@@ -1,6 +1,11 @@
 {
-  "at" : "2026-12-19T10:08:37.993441617Z",
-  "changes" : [ ],
+  "at" : "2026-12-19T19:53:26.749693311Z",
+  "changes" : [ {
+    "kind" : "php-release",
+    "subject" : "php",
+    "version" : "8.6.1",
+    "detail" : "PHP 8.6.1"
+  } ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
