@@ -1,5 +1,5 @@
 {
-  "generatedAt" : "2026-12-22T11:45:26.585053582Z",
+  "generatedAt" : "2026-12-22T21:33:14.756478804Z",
   "plugins" : {
     "apaczka-pl" : {
       "slug" : "apaczka-pl",
@@ -14,7 +14,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://www.apaczka.com/zostan-sprzedawca",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "1.4.4",
         "released" : "2026-08-25T14:42:42.836877Z",
@@ -386,7 +386,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "1.4.7",
         "released" : "2026-08-25T13:53:21.825378Z",
@@ -744,7 +744,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://octol.io/dhl-polska",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "2.1.1",
         "released" : "2026-12-16T12:27:09.060407Z",
@@ -1236,7 +1236,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 1,
       "homepage" : "https://wordpress.org/plugins/flexible-invoices/",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "7.1.7",
         "released" : "2026-12-17T11:51:30.628350Z",
@@ -1719,15 +1719,48 @@
       "vendor" : "WP Desk",
       "category" : "shipping",
       "activeInstalls" : 100000,
-      "latestVersion" : "6.13.12",
-      "lastUpdated" : "2026-12-17 8:42am GMT",
+      "latestVersion" : "6.13.13",
+      "lastUpdated" : "2026-12-22 4:20pm GMT",
       "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "7.4",
       "supportThreads" : 5,
       "supportThreadsResolved" : 4,
       "homepage" : "https://octol.io/fs-plugin-uri",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
+        "version" : "6.13.13",
+        "released" : "2026-12-22T16:20:45.860864Z",
+        "firstSeen" : "2026-12-22T21:33:14.756478804Z",
+        "prerelease" : false,
+        "headers" : {
+          "pluginName" : "Flexible Shipping",
+          "version" : "6.13.13",
+          "requiresPhp" : "7.4",
+          "requiresWp" : "6.4",
+          "wcRequires" : "11.0",
+          "wcTested" : "11.4",
+          "testedWp" : "7.2",
+          "stableTag" : "6.13.13",
+          "requiresPlugins" : [ ],
+          "changelogHead" : "= 6.13.13 - 2026-12-22 =\n* Fixed a PHP 8.4 and 8.5 deprecation warning in the bundled form library.\n\nFor older changelog entries, see the [changelog.txt file](https://plugins.svn.wordpress.org/flexible-shipping/trunk/changelog.txt)."
+        },
+        "checksum" : {
+          "status" : "OK",
+          "filesChecked" : 1054,
+          "mismatched" : [ ],
+          "missing" : [ ],
+          "detail" : "all 1054 listed files checked: code files match"
+        },
+        "zipSha256" : "6c29b999c9aac1f70ec4432a5727cdb9fdf3f8c93bf7e0e09f3362aa2bb36282",
+        "zipBytes" : 12760090,
+        "forum" : {
+          "topics7d" : 0,
+          "mentioningVersion" : 0,
+          "level" : "NONE",
+          "windowComplete" : false,
+          "sample" : [ ]
+        }
+      }, {
         "version" : "6.13.12",
         "released" : "2026-12-17T08:42:03.865330Z",
         "firstSeen" : "2026-12-17T11:03:25.242795687Z",
@@ -2224,7 +2257,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://furgonetka.pl",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "1.9.11",
         "released" : "2026-11-26T11:01:22.621441Z",
@@ -2656,7 +2689,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "2.7.2",
         "released" : "2026-12-14T11:04:12.677841Z",
@@ -3056,7 +3089,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://imoje.pl",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "4.16.1",
         "released" : "2026-09-08T10:02:02.165483Z",
@@ -3409,7 +3442,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://wordpress.org/plugins/inpost-for-woocommerce/",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "2.0.2",
         "released" : "2026-12-03T11:02:06.975883Z",
@@ -3810,10 +3843,10 @@
       "lastUpdated" : "2026-12-03 11:12am GMT",
       "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "7.4",
-      "supportThreads" : 3,
+      "supportThreads" : 4,
       "supportThreadsResolved" : 2,
       "homepage" : "https://www.wpdesk.pl/sklep/faktury-ksef/",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "2.6.5",
         "released" : "2026-12-03T11:12:20.592993Z",
@@ -4253,7 +4286,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/iworks/omnibus/",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "3.0.5",
         "released" : "2026-10-22T08:13:20.518091Z",
@@ -4633,7 +4666,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/pay-now/paynow-woocommerce",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "2.5.13",
         "released" : "2026-11-06T09:27:55.133629Z",
@@ -4996,15 +5029,48 @@
       "vendor" : "Autopay",
       "category" : "payment",
       "activeInstalls" : 1000,
-      "latestVersion" : "2.3.4",
-      "lastUpdated" : "2026-12-07 6:42am GMT",
+      "latestVersion" : "2.3.5",
+      "lastUpdated" : "2026-12-22 4:35pm GMT",
       "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "7.4",
       "supportThreads" : 4,
       "supportThreadsResolved" : 4,
       "homepage" : "https://www.wpdesk.pl/sk/pay-wp-plugin",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
+        "version" : "2.3.5",
+        "released" : "2026-12-22T16:35:12.278827Z",
+        "firstSeen" : "2026-12-22T21:33:14.756478804Z",
+        "prerelease" : false,
+        "headers" : {
+          "pluginName" : "Autopay for WooCommerce",
+          "version" : "2.3.5",
+          "requiresPhp" : "7.4",
+          "requiresWp" : "6.4",
+          "wcRequires" : "11.0",
+          "wcTested" : "11.4",
+          "testedWp" : "7.2",
+          "stableTag" : "2.3.5",
+          "requiresPlugins" : [ ],
+          "changelogHead" : "= 2.3.5 - 2026-12-22 =\n* Restricted recurring payment activations (RPAN) to verified notifications for matching subscription orders.\n* Prevented ambiguous signatures in payment redirect forms.\n* Strengthened signature verification for Autopay payment notifications (ITN).\n* Removed payment callback query parameters from debug logs."
+        },
+        "checksum" : {
+          "status" : "OK",
+          "filesChecked" : 1216,
+          "mismatched" : [ ],
+          "missing" : [ ],
+          "detail" : "all 1216 listed files checked: code files match"
+        },
+        "zipSha256" : "a9b1a3708584885da2701dd8e63c6bbcbec77b3293b5f03856f993832a2bca6a",
+        "zipBytes" : 1798857,
+        "forum" : {
+          "topics7d" : 0,
+          "mentioningVersion" : 0,
+          "level" : "NONE",
+          "windowComplete" : false,
+          "sample" : [ ]
+        }
+      }, {
         "version" : "2.3.4",
         "released" : "2026-12-07T06:42:13.036578Z",
         "firstSeen" : "2026-12-07T17:23:23.039757510Z",
@@ -5416,15 +5482,49 @@
       "vendor" : "Autopay",
       "category" : "payment",
       "activeInstalls" : 3000,
-      "latestVersion" : "5.2.0",
-      "lastUpdated" : "2026-12-17 1:43pm GMT",
+      "latestVersion" : "5.2.1",
+      "lastUpdated" : "2026-12-22 4:48pm GMT",
       "apiTestedWp" : "7.2",
       "apiRequiresPhp" : "7.4",
-      "supportThreads" : 0,
+      "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://wordpress.org/plugins/platnosci-online-blue-media",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
+        "version" : "5.2.1",
+        "released" : "2026-12-22T16:48:11.909441Z",
+        "firstSeen" : "2026-12-22T21:33:14.756478804Z",
+        "prerelease" : false,
+        "headers" : {
+          "pluginName" : "Autopay",
+          "version" : "5.2.1",
+          "license" : "GPL-2.0-or-later",
+          "requiresPhp" : "7.4",
+          "requiresWp" : "6.0",
+          "wcRequires" : "7.9",
+          "wcTested" : "11.4.1",
+          "testedWp" : "7.2",
+          "stableTag" : "5.2.1",
+          "requiresPlugins" : [ ],
+          "changelogHead" : "### 5.2.1 (22.12.2026) ###\n* Security: improved payment notification processing. Immediate update is recommended.\n\n### 5.2.0 (17.12.2026) ###\n* Added: support for recurring BLIK payments (BLIK Recurring) with Flexible Subscriptions.\n* Added: BLIK Recurring activation verification and notifications for failed activations.\n* Improved: subscription renewal diagnostics in the admin panel.\n* Improved: appearance, consistency and accessibility (WCAG 2.1 A/AA) of the payment method list in classic and block checkout.\n* Fixed: Google Pay payment processing in block checkout.\n* Fixed: BLIK payment status verification and display.\n* Changed: custom CSS saved in the plugin is switched off once during t …"
+        },
+        "checksum" : {
+          "status" : "OK",
+          "filesChecked" : 743,
+          "mismatched" : [ ],
+          "missing" : [ ],
+          "detail" : "all 743 listed files checked: code files match"
+        },
+        "zipSha256" : "042123cccc536e80fd646a52bafa60b1659157eae6daca44636489bab59f346a",
+        "zipBytes" : 2143883,
+        "forum" : {
+          "topics7d" : 0,
+          "mentioningVersion" : 0,
+          "level" : "NONE",
+          "windowComplete" : false,
+          "sample" : [ ]
+        }
+      }, {
         "version" : "5.2.0",
         "released" : "2026-12-17T13:43:10.070755Z",
         "firstSeen" : "2026-12-17T20:38:36.933973099Z",
@@ -5452,11 +5552,15 @@
         "zipSha256" : "1adabefa71512395cc431bc27c006650729fb9ec8ea93e2a26ed12061063c6ae",
         "zipBytes" : 2140279,
         "forum" : {
-          "topics7d" : 0,
-          "mentioningVersion" : 0,
-          "level" : "NONE",
+          "topics7d" : 1,
+          "mentioningVersion" : 1,
+          "level" : "LOW",
           "windowComplete" : false,
-          "sample" : [ ]
+          "sample" : [ {
+            "title" : "[Autopay] Blokada przycisku zamówienia po aktualizacji 5.2.0",
+            "link" : "https://wordpress.org/support/topic/blokada-przycisku-zamowienia-po-aktualizacji-5-2-0/",
+            "date" : "2026-12-22T12:39:14Z"
+          } ]
         }
       }, {
         "version" : "5.1.2",
@@ -5898,7 +6002,7 @@
       "supportThreads" : 0,
       "supportThreadsResolved" : 0,
       "homepage" : "https://trustmate.io",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "1.18.1",
         "released" : "2026-09-28T05:50:02.763574Z",
@@ -6244,7 +6348,7 @@
       "supportThreads" : 2,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/kkarpieszuk/wc-price-history",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "3.2.9",
         "released" : "2026-10-30T09:27:41.114804Z",
@@ -6632,7 +6736,7 @@
       "supportThreads" : 1,
       "supportThreadsResolved" : 0,
       "homepage" : "https://github.com/PayU/woo-payu-payment-gateway",
-      "checkedAt" : "2026-12-22T11:45:26.585053582Z",
+      "checkedAt" : "2026-12-22T21:33:14.756478804Z",
       "releases" : [ {
         "version" : "2.12.4",
         "released" : "2026-12-18T06:42:55.940541Z",
@@ -7144,6 +7248,6 @@
       "activeSupportUntil" : "2021-11-28",
       "eol" : "2022-11-28"
     } ],
-    "checkedAt" : "2026-12-22T11:45:26.585053582Z"
+    "checkedAt" : "2026-12-22T21:33:14.756478804Z"
   }
 }

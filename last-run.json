@@ -1,6 +1,21 @@
 {
-  "at" : "2026-12-22T11:45:26.585053582Z",
-  "changes" : [ ],
+  "at" : "2026-12-22T21:33:14.756478804Z",
+  "changes" : [ {
+    "kind" : "plugin-release",
+    "subject" : "flexible-shipping",
+    "version" : "6.13.13",
+    "detail" : "Flexible Shipping 6.13.13"
+  }, {
+    "kind" : "plugin-release",
+    "subject" : "platnosci-online-blue-media",
+    "version" : "5.2.1",
+    "detail" : "Autopay (Blue Media) 5.2.1"
+  }, {
+    "kind" : "plugin-release",
+    "subject" : "pay-wp",
+    "version" : "2.3.5",
+    "detail" : "Autopay dla WooCommerce 2.3.5"
+  } ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
