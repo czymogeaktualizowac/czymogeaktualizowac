@@ -1,5 +1,5 @@
 {
-  "at" : "2026-12-24T21:22:14.473166113Z",
+  "at" : "2026-12-25T11:39:26.617868831Z",
   "latestVersion" : {
     "apaczka-pl" : "1.4.4",
     "apaczka-pl-mapa-punktow" : "1.4.7",
@@ -36,7 +36,7 @@
     "platnosci-online-blue-media" : "ok",
     "trustmate-io-integration-for-woocommerce" : "ok",
     "wc-price-history" : "ok",
-    "woo-payu-payment-gateway" : "none"
+    "woo-payu-payment-gateway" : "bad"
   },
   "woo" : "11.4.1",
   "wp" : "7.2",
