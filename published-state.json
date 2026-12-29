@@ -1,5 +1,5 @@
 {
-  "at" : "2026-12-29T12:46:51.781741100Z",
+  "at" : "2026-12-29T22:17:11.488519286Z",
   "latestVersion" : {
     "apaczka-pl" : "1.4.4",
     "apaczka-pl-mapa-punktow" : "1.4.7",
@@ -38,7 +38,7 @@
     "wc-price-history" : "ok",
     "woo-payu-payment-gateway" : "bad"
   },
-  "woo" : "11.4.1",
+  "woo" : "11.4.2",
   "wp" : "7.2",
   "php" : "8.6.1"
 }
