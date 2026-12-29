@@ -1,6 +1,11 @@
 {
-  "at" : "2026-12-29T12:45:40.786290711Z",
-  "changes" : [ ],
+  "at" : "2026-12-29T22:16:03.059862723Z",
+  "changes" : [ {
+    "kind" : "woocommerce-release",
+    "subject" : "woocommerce",
+    "version" : "11.4.2",
+    "detail" : "WooCommerce 11.4.2"
+  } ],
   "errors" : [ ],
   "pluginsOk" : 17,
   "pluginsTracked" : 17
